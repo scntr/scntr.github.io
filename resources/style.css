@@ -436,6 +436,48 @@ select {
   height: auto;
 }
 
+.image-zoom {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.lightbox {
+  width: min(1100px, 95vw);
+  max-height: 95vh;
+  padding: 0;
+  border: 0;
+  cursor: zoom-out;
+}
+
+.lightbox::backdrop {
+  background: rgba(0, 0, 0, 0.85);
+}
+
+.lightbox__image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.lightbox__close {
+  position: sticky;
+  top: 0.5rem;
+  float: right;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin: 0.5rem 0.5rem -3rem 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.75);
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
 .event-meta {
   display: grid;
   grid-template-columns: max-content minmax(0, 1fr);

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kayıt | SAP Community Türkiye</title>
+  <link rel="stylesheet" href="../resources/style.css">
+  <link rel="icon" href="../resources/SAP Community Turkey.png" type="image/png">
+</head>
+<body>
+  <main class="page-shell">
+    <h1>SAP Inside Track İstanbul 2026</h1>
+    <p><strong>Kayıt yakında açılacak.</strong> / Registration opens soon.</p>
+    <p><a class="text-link" href="../event.html?id=sitist-istanbul-2026">Etkinlik detayları / Event details</a></p>
+  </main>
+  <script>
+    // Redirects once registrationLink is filled in content/events.json.
+    fetch("../content/events.json")
+      .then((response) => response.json())
+      .then((events) => {
+        const event = events.find((item) => item.id === "sitist-istanbul-2026");
+        if (event && event.registrationLink) window.location.replace(event.registrationLink);
+      });
+  </script>
+</body>
+</html>

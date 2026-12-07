@@ -82,6 +82,8 @@ The `eventDescriptions` object supplies the top description on the Events page. 
 | `date` | Yes | ISO date. |
 | `status` | Yes | `upcoming` or `past`; maintainers update it manually. |
 | `speakers` | No | Presenter names associated with the event. |
+| `mapLink` | No | Map URL, shown below the location on the event page. |
+| `registrationLink` | No | Registration form URL, shown for upcoming events. An empty string shows "Coming soon" and links to `kayit/`, which redirects once the İstanbul 2026 value is filled in `events.json`. |
 | `image` | No | Repository-hosted image path. |
 | `imageAlt` | No | Required when `image` is present. |
 | `agenda` | No | Ordered array of Agenda Items. |
