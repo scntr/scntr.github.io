@@ -55,6 +55,12 @@
       date: "Date",
       location: "Location",
       presenters: "Presenters",
+      registration: "Registration",
+      registerNow: "Register",
+      comingSoon: "Coming soon",
+      enlargeImage: "Enlarge image",
+      showOnMap: "Show on map",
+      close: "Close",
       eventTypes: eventGroups
     },
     tr: {
@@ -101,8 +107,14 @@
       presentation: "Sunum",
       presentationNumber: "Sunum",
       date: "Tarih",
-      location: "Konum",
-      presenters: "Konuşmacılar"
+      location: "Yer",
+      presenters: "Konuşmacılar",
+      registration: "Kayıt",
+      registerNow: "Kayıt ol",
+      comingSoon: "Yakında",
+      enlargeImage: "Resmi büyüt",
+      showOnMap: "Haritada göster",
+      close: "Kapat"
     }
   };
   const localeStorageKey = "sap-community-locale";
@@ -202,6 +214,31 @@
     });
     slot.append(image);
     slot.hidden = false;
+  };
+
+  const enableZoom = (slot) => {
+    const image = slot?.querySelector("img");
+    if (!image) return;
+    const trigger = element("button", "image-zoom");
+    trigger.type = "button";
+    trigger.title = copy("enlargeImage");
+    trigger.setAttribute("aria-label", `${copy("enlargeImage")}: ${image.alt}`);
+    const dialog = element("dialog", "lightbox");
+    dialog.setAttribute("aria-label", image.alt);
+    const close = element("button", "lightbox__close", "×");
+    close.type = "button";
+    close.setAttribute("aria-label", copy("close"));
+    const large = element("img", "lightbox__image");
+    large.src = image.src;
+    large.alt = image.alt;
+    dialog.append(close, large);
+    dialog.addEventListener("click", () => dialog.close());
+    trigger.addEventListener("click", () => {
+      dialog.showModal();
+      dialog.scrollTop = 0;
+    });
+    trigger.append(image);
+    slot.append(trigger, dialog);
   };
 
   const addLink = (parent, href, label, className = "text-link") => {
@@ -507,8 +544,21 @@
     const meta = document.getElementById("event-meta");
     addMeta(meta, copy("date"), formatDate(event.date));
     addMeta(meta, copy("location"), `${localized.location} · ${event.city}`);
+    if (event.mapLink) {
+      const line = element("div");
+      addLink(line, event.mapLink, copy("showOnMap"));
+      line.firstChild.target = "_blank";
+      line.firstChild.rel = "noopener";
+      meta.lastElementChild.append(line);
+    }
     addMeta(meta, copy("presenters"), Array.isArray(localized.speakers) ? localized.speakers.join(" · ") : "");
+    if (event.status === "upcoming" && event.registrationLink !== undefined) {
+      const registration = element("dd");
+      addLink(registration, event.registrationLink || localHref("kayit/"), copy(event.registrationLink ? "registerNow" : "comingSoon"));
+      meta.append(element("dt", null, copy("registration")), registration);
+    }
     addImage(document.getElementById("event-image-slot"), event.image, localized.imageAlt || localized.title, "event-image");
+    enableZoom(document.getElementById("event-image-slot"));
     const agenda = document.getElementById("agenda-list");
     agenda.replaceChildren();
     if (Array.isArray(localized.agenda) && localized.agenda.length) localized.agenda.forEach((item) => agenda.append(renderAgendaItem(item)));

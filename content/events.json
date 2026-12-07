@@ -89,7 +89,7 @@
     "city": "Ankara",
     "location": "TED University",
     "date": "2026-10-10",
-    "status": "upcoming",
+    "status": "past",
     "agenda": [
       {
         "startTime": "09:00",
@@ -228,10 +228,98 @@
     "title": "SAP Inside Track İstanbul - 2026",
     "type": "SAP Inside Track",
     "city": "İstanbul",
-    "location": "To Be Announced",
-    "date": "To Be Announced",
+    "location": "Istanbul Nişantaşı University NeoTech Campus, Kd. Hakim Albay Süleyman Takkeci Conference Hall, Maslak, Sarıyer",
+    "date": "2026-12-19",
     "status": "upcoming",
-    "agenda": []
+    "mapLink": "https://maps.app.goo.gl/xJ99ErhqtY2yUKjT6",
+    "registrationLink": "",
+    "image": "resources/sitist-2026-poster.png",
+    "imageAlt": "SAP Inside Track Istanbul 2026 event poster",
+    "agenda": [
+      {
+        "startTime": "09:00",
+        "endTime": "09:30",
+        "title": "Registration & Breakfast"
+      },
+      {
+        "startTime": "09:30",
+        "endTime": "10:00",
+        "title": "Opening",
+        "speakers": ["Hilal Kurt", "Abdulbasıt Gülşen"],
+        "speakerLinks": ["https://www.linkedin.com/in/hilal-kurt-804ab9186/", "https://www.linkedin.com/in/abdulbasitg/"]
+      },
+      {
+        "startTime": "10:00",
+        "endTime": "11:00",
+        "title": "Panel Talk: A New World in the Age of AI",
+        "speakers": ["Uğur Candan", "Halil Aksu"],
+        "speakerLinks": ["https://www.linkedin.com/in/ugurcandan/", "https://www.linkedin.com/in/halilaksu/"]
+      },
+      {
+        "startTime": "11:00",
+        "endTime": "12:00",
+        "title": "SAP Business AI Platform: Enterprise AI in the New World",
+        "speakers": ["Abdulbasıt Gülşen"],
+        "speakerLinks": ["https://www.linkedin.com/in/abdulbasitg/"]
+      },
+      {
+        "startTime": "12:00",
+        "endTime": "12:30",
+        "title": "3 Golden Rules for a Successful Transformation",
+        "speakers": ["Ahmet Bilgen"],
+        "speakerLinks": ["https://www.linkedin.com/in/abilgen/"]
+      },
+      {
+        "startTime": "12:30",
+        "endTime": "13:30",
+        "title": "Lunch Break"
+      },
+      {
+        "startTime": "13:30",
+        "endTime": "14:30",
+        "title": "Agent Harness Engineering",
+        "speakers": ["Barış Arslan"],
+        "speakerLinks": ["https://www.linkedin.com/in/xbarslan/"]
+      },
+      {
+        "startTime": "14:30",
+        "endTime": "15:00",
+        "title": "The SAP Business World Transformed by AI",
+        "speakers": ["Umut Ali Yazıcı"],
+        "speakerLinks": ["https://www.linkedin.com/in/umutaliyazici/"]
+      },
+      {
+        "startTime": "15:00",
+        "endTime": "15:30",
+        "title": "SAP Lakehouse & SAP BDC: Next-Generation Data Architecture",
+        "speakers": ["Zahid Yener"],
+        "speakerLinks": ["https://www.linkedin.com/in/zahid-yener-17183b21/"]
+      },
+      {
+        "startTime": "15:30",
+        "endTime": "16:00",
+        "title": "Break"
+      },
+      {
+        "startTime": "16:00",
+        "endTime": "16:30",
+        "title": "MCP & A2A: Foundations of Agentic AI Applications",
+        "speakers": ["Serkan Özcan"],
+        "speakerLinks": ["https://www.linkedin.com/in/serkan-ozcan/"]
+      },
+      {
+        "startTime": "16:30",
+        "endTime": "17:30",
+        "title": "Interactive Session: AI and Careers: Threat or Opportunity?",
+        "speakers": ["Abdulbasıt Gülşen"],
+        "speakerLinks": ["https://www.linkedin.com/in/abdulbasitg/"]
+      },
+      {
+        "startTime": "17:30",
+        "endTime": "18:00",
+        "title": "Raffle & Wrap Up"
+      }
+    ]
   },
   {
     "id": "sitist-istanbul-2010",
