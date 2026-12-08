@@ -244,9 +244,7 @@
       {
         "startTime": "09:30",
         "endTime": "10:00",
-        "title": "Opening",
-        "speakers": ["Hilal Kurt", "Abdulbasıt Gülşen"],
-        "speakerLinks": ["https://www.linkedin.com/in/hilal-kurt-804ab9186/", "https://www.linkedin.com/in/abdulbasitg/"]
+        "title": "Opening"
       },
       {
         "startTime": "10:00",
@@ -284,7 +282,7 @@
       {
         "startTime": "14:30",
         "endTime": "15:00",
-        "title": "The SAP Business World Transformed by AI",
+        "title": "The SAP Business Ecosystem Transformed by AI",
         "speakers": ["Umut Ali Yazıcı"],
         "speakerLinks": ["https://www.linkedin.com/in/umutaliyazici/"]
       },
@@ -310,7 +308,7 @@
       {
         "startTime": "16:30",
         "endTime": "17:30",
-        "title": "Interactive Session: AI and Careers: Threat or Opportunity?",
+        "title": "AI and Careers: Threat or Opportunity?",
         "speakers": ["Abdulbasıt Gülşen"],
         "speakerLinks": ["https://www.linkedin.com/in/abdulbasitg/"]
       },

@@ -244,9 +244,7 @@
       {
         "startTime": "09:30",
         "endTime": "10:00",
-        "title": "Açılış",
-        "speakers": ["Hilal Kurt", "Abdulbasıt Gülşen"],
-        "speakerLinks": ["https://www.linkedin.com/in/hilal-kurt-804ab9186/", "https://www.linkedin.com/in/abdulbasitg/"]
+        "title": "Açılış"
       },
       {
         "startTime": "10:00",
@@ -310,7 +308,7 @@
       {
         "startTime": "16:30",
         "endTime": "17:30",
-        "title": "İnteraktif Oturum: Yapay Zeka ve Kariyer: Tehdit mi, Fırsat mı?",
+        "title": "Yapay Zeka ve Kariyer: Tehdit mi, Fırsat mı?",
         "speakers": ["Abdulbasıt Gülşen"],
         "speakerLinks": ["https://www.linkedin.com/in/abdulbasitg/"]
       },
