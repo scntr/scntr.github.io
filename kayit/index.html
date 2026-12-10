@@ -16,7 +16,7 @@
     <p><a class="text-link" href="../event.html?id=sitist-istanbul-2026">Etkinlik detayları / Event details</a></p>
   </main>
   <script>
-    // Shows a link to registrationLink (content/events.json). Auto-redirect is disabled for now.
+    // Shows a link to registrationLink (content/events.json). Redirects immediately; the visible link is the fallback.
     fetch("../content/events.json")
       .then((response) => response.json())
       .then((events) => {
@@ -24,6 +24,7 @@
         if (!event || !event.registrationLink) return;
         document.getElementById("registration-url").href = event.registrationLink;
         document.getElementById("redirect-link").hidden = false;
+        window.location.replace(event.registrationLink);
       });
   </script>
 </body>
